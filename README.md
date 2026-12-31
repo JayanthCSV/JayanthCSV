@@ -63,13 +63,6 @@ Coursework: Artificial Intelligence, Probability & Statistics, Data Mining, Data
 - **Libraries:** NumPy, SciPy, pandas, scikit-learn, Matplotlib, PyTorch, TensorFlow, Plotly, NLTK, Seaborn, LangChain
 - **Development:** Git, Jira
 
-### 📜 Featured Projects
-
-- [End-to-End Churn Prediction](https://github.com/JayanthCSV/EndtoEnd_ChurnPredection)
-- [Sentiment Analysis - IMDb](https://github.com/JayanthCSV/SentimentAnalysisIMDB)
-- [Vehicle Insurance Purchase Predictor](https://github.com/JayanthCSV/Vehicle-Insurance-Purchase-Predictor-)
-- [MLOps](https://github.com/JayanthCSV/MLOPS)
-
 ### 🎉 Fun Fact
 
 Mechanical engineering, football, fitness and a love for anime. The journey from engineering to data has taught me to stay curious, keep learning and never give up.
