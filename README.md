@@ -17,7 +17,7 @@
 ## 🍃 About Me
 
 <a href="https://giphy.com/gifs/naruto-shippuden-2y98KScHKeaQM">
-  <img align="right" src="https://giphy.com/gifs/naruto-shippuden-2y98KScHKeaQM" width="400"/>
+  <img align="right" src="https://media.giphy.com/media/2y98KScHKeaQM/giphy.gif" alt="Naruto Shippuden" width="400"/>
 </a>
 
 Mechanical engineer turned data enthusiast. I'm a Northeastern University graduate with a background in analytics, machine learning, data engineering and software quality. I enjoy digging into complex datasets, finding meaningful patterns and turning ideas into practical solutions.
