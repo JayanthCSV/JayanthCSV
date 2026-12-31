@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/50116107/170499945-128bf650-2085-490d-9c85-d699b80669e9.gif" alt="Animated banner" width="1000"/>
+  <img src="./assets/shinobi-data-lab.gif" alt="JayanthCSV animated pixel-art shinobi data science banner" width="1000"/>
 </p>
 
 <h1 align="center">Hey, I'm Jayanth Nayak Malothu 🍥</h1>
