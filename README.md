@@ -16,8 +16,8 @@
 
 ## 🍃 About Me
 
-<a href="https://giphy.com/gifs/naruto-shippuden-uzumaki-DOr0ADKYtLCfvfKwjj">
-  <img align="right" src="https://media.giphy.com/media/DOr0ADKYtLCfvfKwjj/giphy.gif" alt="Naruto running" width="210"/>
+<a href="https://giphy.com/gifs/naruto-shippuden-2y98KScHKeaQM">
+  <img align="right" src="https://giphy.com/gifs/naruto-shippuden-2y98KScHKeaQM" alt="Naruto running" width="210"/>
 </a>
 
 Mechanical engineer turned data enthusiast. I'm a Northeastern University graduate with a background in analytics, machine learning, data engineering and software quality. I enjoy digging into complex datasets, finding meaningful patterns and turning ideas into practical solutions.
@@ -40,7 +40,7 @@ Coursework: Artificial Intelligence, Probability & Statistics, Data Mining, Data
 | :--- | :--- |
 | **TikTok USDS Joint Venture** | Current |
 | **Northeastern University** | Research Assistant |
-| **WORKSTAM** | Data Engineer Intern (Apr - Jun 2024) |
+| **Workstam** | Data Engineer Intern (Apr - Jun 2024) |
 | **Finastra** | QA Automation Engineer (Jun - Dec 2022) |
 
 ### 🛠️ Skills | My Jutsu Toolkit
